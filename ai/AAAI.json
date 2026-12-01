@@ -5,6 +5,11 @@
   "dblp": "https://dblp.org/db/conf/aaai/index.html",
   "yearly_data": [
     {
+      "year": 2027,
+      "submitted": 42024,
+      "accepted": 5545
+    },
+    {
       "year": 2026,
       "submitted": 23680,
       "accepted": 4167
