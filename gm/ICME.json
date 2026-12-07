@@ -5,6 +5,11 @@
   "dblp": "https://dblp.org/db/conf/icmcs/index.html",
   "yearly_data": [
     {
+      "year": 2026,
+      "accepted": 1092,
+      "submitted": 3989
+    },
+    {
       "year": 2025,
       "accepted": 1022,
       "submitted": 3737
