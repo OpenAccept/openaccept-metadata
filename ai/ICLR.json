@@ -5,6 +5,11 @@
   "dblp": "https://dblp.org/db/conf/iclr/index.html",
   "yearly_data": [
     {
+      "year": 2027,
+      "accepted": 10876,
+      "submitted": 42762
+    },
+    {
       "year": 2026,
       "accepted": 5339,
       "submitted": 18949
