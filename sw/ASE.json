@@ -5,6 +5,12 @@
   "dblp": "https://dblp.org/db/conf/kbse/index.html",
   "yearly_data": [
     {
+      "year": 2026,
+      "accepted": 263,
+      "submitted": 1304,
+      "source": "https://dl.acm.org/doi/proceedings/10.1145/3832783"
+    },
+    {
       "year": 2025,
       "accepted": 246,
       "submitted": 1181
