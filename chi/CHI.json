@@ -5,6 +5,12 @@
   "dblp": "https://dblp.org/db/conf/chi/index.html",
   "yearly_data": [
     {
+      "year": 2026,
+      "accepted": 1705,
+      "submitted": 6730,
+      "source": "https://chi2026.acm.org/2026/02/06/insights-into-the-papers-track-post-pc-meeting-outcomes/"
+    },
+    {
       "year": 2025,
       "accepted": 1249,
       "submitted": 5020,
@@ -67,5 +73,6 @@
     "CCF2022": "A",
     "CCF2026": "A",
     "ICORE2026": "A*"
-  }
+  },
+  "remarks": "The main 'paper track' statistics contain three types of contributions (short, standard, and excessive) collectively."
 }

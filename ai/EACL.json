@@ -5,6 +5,12 @@
   "dblp": "https://dblp.org/db/conf/eacl/index.html",
   "yearly_data": [
     {
+      "year": 2026,
+      "accepted": 445,
+      "submitted": 1365,
+      "source": "https://aclanthology.org/2026.eacl-long.0.pdf"
+    },
+    {
       "year": 2024,
       "accepted": 226,
       "submitted": 1114,
@@ -40,6 +46,12 @@
   "second_track": "Findings",
   "second_track_yearly_data": [
     {
+      "year": 2026,
+      "accepted": 355,
+      "submitted": 1365,
+      "source": "https://aclanthology.org/2026.eacl-long.0.pdf"
+    },
+    {
       "year": 2024,
       "accepted": 163,
       "submitted": 1114,
@@ -52,7 +64,7 @@
       "source": "https://aclanthology.org/2023.eacl-main.0.pdf#page=8.07"
     }
   ],
-  "remarks": "EACL is only held in Europe. EACL will be skipped when ACL is held in Europe. In *ACL venues, #submitted represents the # of original submissions to the ARR, rather than the # of commitments to the specific venue.",
+  "remarks": "EACL is only held in Europe. EACL will be skipped when ACL is held in Europe. In EACL, #submitted represents the # of commitments to the EACL venue.",
   "ratings": {
     "CCF2022": "TBD",
     "CCF2026": "TBD",
