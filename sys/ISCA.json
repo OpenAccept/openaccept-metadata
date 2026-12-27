@@ -5,6 +5,12 @@
   "dblp": "https://dblp.org/db/conf/isca/index.html",
   "yearly_data": [
     {
+      "year": 2026,
+      "submitted": 850,
+      "accepted": 161,
+      "source": "https://www.sigarch.org/isca-2026-trip-report/"
+    },
+    {
       "year": 2025,
       "accepted": 132,
       "submitted": 570,

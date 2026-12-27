@@ -5,6 +5,11 @@
   "dblp": "https://dblp.org/db/conf/sc/index.html",
   "yearly_data": [
     {
+      "year": 2026,
+      "submitted": 769,
+      "accepted": 149
+    },
+    {
       "year": 2025,
       "accepted": 136,
       "submitted": 623,

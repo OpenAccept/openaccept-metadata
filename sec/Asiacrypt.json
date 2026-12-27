@@ -5,6 +5,12 @@
   "dblp": "https://dblp.org/db/conf/asiacrypt/index.html",
   "yearly_data": [
     {
+      "year": 2026,
+      "submitted": 772,
+      "accepted": 197,
+      "source": "https://link.springer.com/book/10.1007/978-3-032-45142-2?page=1"
+    },
+    {
       "year": 2025,
       "accepted": 143,
       "submitted": 533,

@@ -5,6 +5,12 @@
   "dblp": "https://dblp.org/db/conf/focs/index.html",
   "yearly_data": [
     {
+      "year": 2026,
+      "submitted": 673,
+      "accepted": 174,
+      "source": "https://confu.org/FOCS/2026/"
+    },
+    {
       "year": 2025,
       "accepted": 137,
       "submitted": 546,

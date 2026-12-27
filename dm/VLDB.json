@@ -5,9 +5,63 @@
   "dblp": "https://dblp.org/db/conf/vldb/index.html",
   "yearly_data": [
     {
+      "year": 2025,
+      "submitted": 1613,
+      "accepted": 396,
+      "source": "https://dbsj.org/newsletter-vol-18-no-8/"
+    },
+    {
+      "year": 2024,
+      "submitted": 1437,
+      "accepted": 280,
+      "source": "https://dbsj.org/newsletter-vol-17-no-8/"
+    },
+    {
+      "year": 2023,
+      "submitted": 1074,
+      "accepted": 266,
+      "source": "https://dbjapan.dbsj.org/archives/list/dbjapan%40dbsj.org/message/RH6LDOSVH2RVAXXYGESE7JFBDKBQC5NU/"
+    },
+    {
+      "year": 2022,
+      "submitted": 976,
+      "accepted": 265,
+      "source": "https://link.springer.com/content/pdf/10.1007/s00778-025-00930-y.pdf"
+    },
+    {
+      "year": 2021,
+      "submitted": 882,
+      "accepted": 212,
+      "source": "https://link.springer.com/article/10.1007/s00778-023-00792-2"
+    },
+    {
+      "year": 2020,
+      "submitted": 827,
+      "accepted": 207,
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8907556/"
+    },
+    {
+      "year": 2019,
+      "submitted": 677,
+      "accepted": 128,
+      "source": "https://paperity.org/p/256856267/guest-editorial-special-issue-on-vldb-2019"
+    },
+    {
+      "year": 2016,
+      "submitted": 719,
+      "accepted": 112,
+      "source": "https://vldb.org/pvldb/vol9/FrontMatterVol9No14.pdf#page=7"
+    },
+    {
       "year": 2015,
       "accepted": 151,
       "submitted": 710
+    },
+    {
+      "year": 2014,
+      "submitted": 695,
+      "accepted": 139,
+      "source": "https://link.springer.com/content/pdf/10.1007/s00778-015-0399-9.pdf"
     },
     {
       "year": 2013,

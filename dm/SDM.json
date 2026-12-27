@@ -5,6 +5,11 @@
   "dblp": "https://dblp.org/db/conf/sdm/index.html",
   "yearly_data": [
     {
+      "year": 2025,
+      "submitted": 228,
+      "accepted": 61
+    },
+    {
       "year": 2024,
       "accepted": 98,
       "submitted": 335
@@ -23,6 +28,12 @@
       "year": 2021,
       "accepted": 85,
       "submitted": 400
+    },
+    {
+      "year": 2020,
+      "submitted": 388,
+      "accepted": 75,
+      "source": "https://journals.sagepub.com/doi/10.1089/big.2020.29040.edi"
     },
     {
       "year": 2018,

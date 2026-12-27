@@ -5,6 +5,12 @@
   "dblp": "https://dblp.org/db/conf/icalp/index.html",
   "yearly_data": [
     {
+      "year": 2026,
+      "submitted": 628,
+      "accepted": 190,
+      "source": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol374-icalp2026/LIPIcs.ICALP.2026.0/LIPIcs.ICALP.2026.0.pdf#page=17"
+    },
+    {
       "year": 2025,
       "accepted": 170,
       "submitted": 580

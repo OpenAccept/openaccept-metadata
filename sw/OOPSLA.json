@@ -5,6 +5,11 @@
   "dblp": "https://dblp.org/db/conf/oopsla/index.html",
   "yearly_data": [
     {
+      "year": 2025,
+      "submitted": 590,
+      "accepted": 214
+    },
+    {
       "year": 2024,
       "accepted": 148,
       "submitted": 384

@@ -5,6 +5,12 @@
   "dblp": "https://dblp.org/db/conf/iccad/index.html",
   "yearly_data": [
     {
+      "year": 2026,
+      "accepted": 341,
+      "submitted": 1434,
+      "source": "https://confcats-event-sessions.s3.us-east-1.amazonaws.com/iccad26/uploads/ICCAD_2026_Program_v17.pdf#page=7"
+    },
+    {
       "year": 2025,
       "accepted": 266,
       "submitted": 1078,

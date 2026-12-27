@@ -5,6 +5,12 @@
   "dblp": "https://dblp.org/db/conf/micro/index.html",
   "yearly_data": [
     {
+      "year": 2026,
+      "submitted": 842,
+      "accepted": 213,
+      "source": "https://prof-oguzergin.github.io/CompArch-HallOfFame/"
+    },
+    {
       "year": 2025,
       "accepted": 123,
       "submitted": 597,

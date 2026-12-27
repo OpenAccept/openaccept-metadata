@@ -5,6 +5,12 @@
   "dblp": "https://dblp.uni-trier.de/db/conf/uss/index.html",
   "yearly_data": [
     {
+      "year": 2026,
+      "accepted": 362,
+      "submitted": 2750,
+      "source": "https://www.usenix.org/sites/default/files/sec26_message.pdf"
+    },
+    {
       "year": 2025,
       "accepted": 407,
       "submitted": 2385,

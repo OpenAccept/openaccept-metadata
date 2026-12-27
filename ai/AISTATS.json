@@ -5,6 +5,12 @@
   "dblp": "https://dblp.org/db/conf/aistats/index.html",
   "yearly_data": [
     {
+      "year": 2026,
+      "submitted": 2102,
+      "accepted": 590,
+      "source": "https://www.linkedin.com/posts/asolin_aistats2026-tangier-morocco-activity-7424831733768044544-DjfS"
+    },
+    {
       "year": 2025,
       "accepted": 583,
       "submitted": 1861
@@ -13,6 +19,11 @@
       "year": 2024,
       "accepted": 546,
       "submitted": 1980
+    },
+    {
+      "year": 2023,
+      "submitted": 1689,
+      "accepted": 496
     },
     {
       "year": 2022,

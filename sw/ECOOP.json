@@ -5,6 +5,12 @@
   "dblp": "https://dblp.org/db/conf/ecoop/index.html",
   "yearly_data": [
     {
+      "year": 2026,
+      "submitted": 98,
+      "accepted": 30,
+      "source": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ECOOP.2026.0"
+    },
+    {
       "year": 2025,
       "accepted": 42,
       "submitted": 102,

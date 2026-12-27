@@ -5,6 +5,12 @@
   "dblp": "https://dblp.org/db/conf/sigmod/index.html",
   "yearly_data": [
     {
+      "year": 2026,
+      "submitted": 1049,
+      "accepted": 349,
+      "source": "https://paperity.org/p/376894088/pacmmod-v4-n3-sigmod-june-2026-editorial"
+    },
+    {
       "year": 2025,
       "accepted": 250,
       "submitted": 1008,

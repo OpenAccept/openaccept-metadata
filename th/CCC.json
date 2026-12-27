@@ -5,6 +5,12 @@
   "dblp": "https://dblp.org/db/conf/coco/index.html",
   "yearly_data": [
     {
+      "year": 2026,
+      "submitted": 124,
+      "accepted": 42,
+      "source": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol383-ccc2026/LIPIcs.CCC.2026.0/LIPIcs.CCC.2026.0.pdf#page=9"
+    },
+    {
       "year": 2025,
       "accepted": 36,
       "submitted": 91,

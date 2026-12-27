@@ -5,6 +5,12 @@
   "dblp": "https://dblp.org/db/conf/rtss/index.html",
   "yearly_data": [
     {
+      "year": 2026,
+      "submitted": 350,
+      "accepted": 48,
+      "source": "https://www.cs.ubc.ca/news/2026/12/RTSS2026"
+    },
+    {
       "year": 2025,
       "accepted": 43,
       "submitted": 200,

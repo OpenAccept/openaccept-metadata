@@ -5,6 +5,12 @@
   "dblp": "https://dblp.org/db/conf/cases/index.html",
   "yearly_data": [
     {
+      "year": 2026,
+      "submitted": 197,
+      "accepted": 52,
+      "source": "https://cases26.hotcrp.com/"
+    },
+    {
       "year": 2025,
       "accepted": 23,
       "submitted": 71,
@@ -29,6 +35,12 @@
       "year": 2021,
       "accepted": 11,
       "submitted": 44
+    },
+    {
+      "year": 2019,
+      "submitted": 75,
+      "accepted": 16,
+      "source": "https://github.com/Xovee/cs-conf-stats/blob/main/data/conf.json"
     },
     {
       "year": 2018,

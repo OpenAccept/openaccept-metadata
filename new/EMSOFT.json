@@ -5,6 +5,17 @@
   "dblp": "https://dblp.org/db/conf/emsoft/index.html",
   "yearly_data": [
     {
+      "year": 2026,
+      "submitted": 184,
+      "accepted": 49,
+      "source": "https://emsoft26.hotcrp.com/"
+    },
+    {
+      "year": 2025,
+      "submitted": 100,
+      "accepted": 27
+    },
+    {
       "year": 2024,
       "accepted": 28,
       "submitted": 129

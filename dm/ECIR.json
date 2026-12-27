@@ -74,6 +74,12 @@
   "second_track": "Short Paper Track",
   "second_track_yearly_data": [
     {
+      "year": 2026,
+      "submitted": 108,
+      "accepted": 37,
+      "source": "https://christinebauer.eu/post/20260404_ecir2026/"
+    },
+    {
       "year": 2025,
       "accepted": 42,
       "submitted": 162,

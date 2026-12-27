@@ -5,6 +5,11 @@
   "dblp": "https://dblp.org/db/conf/kdd/index.html",
   "yearly_data": [
     {
+      "year": 2026,
+      "submitted": 3252,
+      "accepted": 602
+    },
+    {
       "year": 2025,
       "accepted": 552,
       "submitted": 2955
@@ -72,6 +77,11 @@
   ],
   "second_track": "Applied Data Science",
   "second_track_yearly_data": [
+    {
+      "year": 2026,
+      "submitted": 715,
+      "accepted": 141
+    },
     {
       "year": 2025,
       "accepted": 155,

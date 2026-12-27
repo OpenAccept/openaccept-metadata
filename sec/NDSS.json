@@ -5,6 +5,12 @@
   "dblp": "https://dblp.org/db/conf/ndss/index.html",
   "yearly_data": [
     {
+      "year": 2026,
+      "submitted": 1481,
+      "accepted": 265,
+      "source": "https://www.ndss-symposium.org/wp-content/uploads/NDSS2026_Proceedings_Front_Matter.pdf#page=46"
+    },
+    {
       "year": 2025,
       "accepted": 211,
       "submitted": 1311,

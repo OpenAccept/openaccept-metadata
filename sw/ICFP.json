@@ -5,6 +5,17 @@
   "dblp": "https://dblp.org/db/conf/icfp/index.html",
   "yearly_data": [
     {
+      "year": 2026,
+      "submitted": 114,
+      "accepted": 38,
+      "source": "https://www.conferences-computer.science/icfp/2026/"
+    },
+    {
+      "year": 2025,
+      "submitted": 110,
+      "accepted": 36
+    },
+    {
       "year": 2024,
       "accepted": 35,
       "submitted": 106

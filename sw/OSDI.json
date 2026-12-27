@@ -5,6 +5,12 @@
   "dblp": "https://dblp.org/db/conf/osdi/index.html",
   "yearly_data": [
     {
+      "year": 2026,
+      "submitted": 669,
+      "accepted": 134,
+      "source": "https://www.usenix.org/sites/default/files/osdi26-message.pdf"
+    },
+    {
       "year": 2025,
       "accepted": 48,
       "submitted": 327,

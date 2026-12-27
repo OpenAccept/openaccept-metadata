@@ -5,6 +5,12 @@
   "dblp": "https://dblp.org/db/conf/popl/index.html",
   "yearly_data": [
     {
+      "year": 2026,
+      "submitted": 371,
+      "accepted": 91,
+      "source": "https://popl26.hotcrp.com/"
+    },
+    {
       "year": 2025,
       "accepted": 79,
       "submitted": 298

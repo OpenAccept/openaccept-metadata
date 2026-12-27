@@ -5,6 +5,12 @@
   "dblp": "https://dblp.org/db/conf/siggraph/index.html",
   "yearly_data": [
     {
+      "year": 2026,
+      "submitted": 961,
+      "accepted": 195,
+      "source": "https://doi.org/10.1145/3815597"
+    },
+    {
       "year": 2025,
       "accepted": 174,
       "submitted": 771
@@ -72,6 +78,12 @@
   ],
   "second_track": "Journal Track",
   "second_track_yearly_data": [
+    {
+      "year": 2026,
+      "submitted": 1177,
+      "accepted": 132,
+      "source": "https://doi.org/10.1145/3815597"
+    },
     {
       "year": 2025,
       "accepted": 132,

@@ -5,6 +5,12 @@
   "dblp": "https://dblp.org/db/conf/eurographics/index.html",
   "yearly_data": [
     {
+      "year": 2026,
+      "submitted": 253,
+      "accepted": 96,
+      "source": "https://diglib.eg.org/bitstreams/b76dd320-c50b-4029-808f-8e8a7d6d50d2/download"
+    },
+    {
       "year": 2025,
       "accepted": 75,
       "submitted": 205
@@ -28,6 +34,12 @@
       "year": 2021,
       "accepted": 47,
       "submitted": 129
+    },
+    {
+      "year": 2019,
+      "submitted": 121,
+      "accepted": 37,
+      "source": "https://confu.org/EuroGraphics/2019/"
     },
     {
       "year": 2016,

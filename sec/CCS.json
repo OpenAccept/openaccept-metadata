@@ -5,6 +5,11 @@
   "dblp": "https://dblp.org/db/conf/ccs/index.html",
   "yearly_data": [
     {
+      "year": 2026,
+      "submitted": 3384,
+      "accepted": 486
+    },
+    {
       "year": 2025,
       "accepted": 316,
       "submitted": 2278,

@@ -5,6 +5,11 @@
   "dblp": "https://dblp.org/db/conf/cav/index.html",
   "yearly_data": [
     {
+      "year": 2026,
+      "submitted": 319,
+      "accepted": 81
+    },
+    {
       "year": 2025,
       "accepted": 79,
       "submitted": 305

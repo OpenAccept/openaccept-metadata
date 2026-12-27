@@ -5,6 +5,12 @@
   "dblp": "https://dblp.org/db/conf/mobicom/index.html",
   "yearly_data": [
     {
+      "year": 2026,
+      "submitted": 628,
+      "accepted": 88,
+      "source": "https://confu.org/MobiCom/2026/"
+    },
+    {
       "year": 2025,
       "accepted": 77,
       "submitted": 588,
